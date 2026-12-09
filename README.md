@@ -78,3 +78,21 @@ Entrada inválida é recusada com a lista de erros. Sem upload, usa `dados/cenar
 - Limiares (q, p, v) são ilustrativos; na dissertação serão calibrados e submetidos a análise
   de sensibilidade.
 - Ainda sem medição com a liboqs. O gerador de cenários é simples (faixas uniformes por tipo de uso).
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv sync
+```
+
+### Executar
+```bash
+python app.py
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
